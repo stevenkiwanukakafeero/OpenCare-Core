@@ -649,5 +649,15 @@ cp env.example .env
 - African healthcare workers for inspiration
 
 ---
+## 🚀 Quick Contribution Guide
+
+If you are new to this project, follow these steps:
+
+1. Fork the repository
+2. Clone your fork:
+   ```bash
+   git clone https://github.com/your-username/OpenCare-Core.git
+
+
 
 **OpenCare-Africa** - Empowering healthcare in Africa through technology.
